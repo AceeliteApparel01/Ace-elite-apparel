@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ace Elite Apparel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.3.0/default/snipcart.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background-color: #f8f8f8;
+      color: #333;
+    }
+    header, footer {
+      background-color: #000;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .section {
+      padding: 40px;
+      text-align: center;
+    }
+    .products {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .product {
+      background-color: white;
+      padding: 20px;
+      width: 250px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 6px;
+    }
+    .product h3 {
+      margin: 10px 0 5px;
+    }
+    .product p {
+      margin: 5px 0;
+    }
+    .snipcart-add-item {
+      background-color: #000;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      margin-top: 10px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ace Elite Apparel</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="https://instagram.com/aceeliteapparel" target="_blank">Instagram</a>
+      <button class="snipcart-checkout">🛒 Cart</button>
+    </nav>
+  </header>
+
+  <div class="section">
+    <h2>Featured Products</h2>
+    <div class="products">
+
+      <!-- Product 1 -->
+      <div class="product">
+        <img src="images/black-tee.jpg" alt="Black Elite Tee">
+        <h3>Black Elite Tee</h3>
+        <p>$29.99</p>
+        <p>Premium cotton tee with minimalist logo. Perfect for everyday wear.</p>
+        <button class="snipcart-add-item"
+          data-item-id="tee001"
+          data-item-name="Black Elite Tee"
+          data-item-price="29.99"
+          data-item-url="/"
+          data-item-description="Premium cotton tee with minimalist logo."
+          data-item-image="images/black-tee.jpg"
+          data-item-custom1-name="Size"
+          data-item-custom1-options="S|M|L|XL"
+          data-item-custom2-name="Color"
+          data-item-custom2-options="Black|White">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product">
+        <img src="images/hoodie.jpg" alt="Signature Hoodie">
+        <h3>Signature Hoodie</h3>
+        <p>$49.99</p>
+        <p>Warm, stylish hoodie with embroidered Ace Elite logo.</p>
+        <button class="snipcart-add-item"
+          data-item-id="hoodie001"
+          data-item-name="Signature Hoodie"
+          data-item-price="49.99"
+          data-item-url="/"
+          data-item-description="Warm, stylish hoodie with embroidered logo."
+          data-item-image="images/hoodie.jpg"
+          data-item-custom1-name="Size"
+          data-item-custom1-options="S|M|L|XL"
+          data-item-custom2-name="Color"
+          data-item-custom2-options="Black|Grey|Navy">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product">
+        <img src="images/cap.jpg" alt="Street Cap">
+        <h3>Street Cap</h3>
+        <p>$19.99</p>
+        <p>Snapback cap with bold Ace Elite embroidery. Adjustable fit.</p>
+        <button class="snipcart-add-item"
+          data-item-id="cap001"
+          data-item-name="Street Cap"
+          data-item-price="19.99"
+          data-item-url="/"
+          data-item-description="Snapback cap with bold embroidery."
+          data-item-image="images/cap.jpg"
+          data-item-custom1-name="Color"
+          data-item-custom1-options="Black|Red|Olive">
+          Add to Cart
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>Contact us: aceeliteapparel@gmail.com</p>
+    <p>&copy; 2025 Ace Elite Apparel</p>
+  </footer>
+
+  <!-- Snipcart Script -->
+  <script async src="https://cdn.snipcart.com/themes/v3.3.0/default/snipcart.js"></script>
+  <div hidden id="snipcart" data-api-key="YOUR_PUBLIC_API_KEY"></div>
+
+</body>
+</html>
